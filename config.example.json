@@ -1,0 +1,1 @@
+{"targets":[{"cert_warn_days":14,"keyword":"expected word on the page","name":"Client website","slow_ms":3000,"timeout_s":10,"url":"https://example.com"},{"cert_warn_days":14,"keyword":null,"name":"Client booking page","slow_ms":3000,"timeout_s":10,"url":"https://example.com/book"}]}

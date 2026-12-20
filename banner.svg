@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b10"/><stop offset="1" stop-color="#2a2110"/></linearGradient></defs>
+<rect width="1280" height="400" fill="url(#g)"/>
+<rect x="56" y="56" width="1168" height="288" rx="24" fill="none" stroke="#d4af37" stroke-width="3"/>
+<text x="96" y="165" font-family="Arial, sans-serif" font-size="58" font-weight="bold" fill="#f5d76e">BBB Readiness Monitor</text>
+<text x="96" y="228" font-family="Arial, sans-serif" font-size="30" fill="#f2ead2">Public URL readiness checks with change alerts</text>
+<text x="96" y="292" font-family="Arial, sans-serif" font-size="24" fill="#c9b978">Monitoring • Uptime • Alerts</text>
+<text x="96" y="330" font-family="Arial, sans-serif" font-size="20" fill="#8f8570">by Enjy Alkady</text>
+</svg>
