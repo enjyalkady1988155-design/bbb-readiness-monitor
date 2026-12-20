@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="675" fill="#FFF8F0"/>
+<rect x="0" y="0" width="1200" height="14" fill="#EA580C"/>
+<circle cx="1120" cy="70" r="120" fill="#EA580C" opacity="0.10"/>
+<circle cx="70" cy="640" r="90" fill="#EA580C" opacity="0.10"/>
+<text x="64" y="92" font-size="46" font-weight="bold" fill="#111111">BBB Readiness Monitor</text>
+<text x="64" y="134" font-size="24" fill="#444444">Zero-cost uptime / change checks for up to 5 public URLs</text>
+<rect x="64" y="158" width="1072" height="430" rx="22" fill="#FFFFFF" stroke="#E8DCCB" stroke-width="2"/>
+<text x="104" y="232" font-size="24" font-weight="bold" fill="#111111">Homepage</text>
+<text x="104" y="262" font-size="19" fill="#666666">https://example.com</text>
+<rect x="700" y="204" width="150" height="40" rx="20" fill="#137333"/>
+<text x="775" y="232" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">UP</text>
+<text x="1096" y="232" font-size="26" font-weight="bold" fill="#111111" text-anchor="end">100/100</text>
+<text x="1096" y="262" font-size="18" fill="#666666" text-anchor="end">HTTP 200 · keyword found · cert OK</text>
+<line x1="104" y1="284" x2="1096" y2="284" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="330" font-size="24" font-weight="bold" fill="#111111">Booking page</text>
+<text x="104" y="360" font-size="19" fill="#666666">https://example.com/book</text>
+<rect x="700" y="302" width="150" height="40" rx="20" fill="#B06000"/>
+<text x="775" y="330" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">DEGRADED</text>
+<text x="1096" y="330" font-size="26" font-weight="bold" fill="#111111" text-anchor="end">65/100</text>
+<text x="1096" y="360" font-size="18" fill="#666666" text-anchor="end">expected keyword &#x27;Book now&#x27; not found</text>
+<line x1="104" y1="382" x2="1096" y2="382" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="428" font-size="24" font-weight="bold" fill="#111111">Contact page</text>
+<text x="104" y="458" font-size="19" fill="#666666">https://example.com/contact</text>
+<rect x="700" y="400" width="150" height="40" rx="20" fill="#B3261E"/>
+<text x="775" y="428" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">DOWN</text>
+<text x="1096" y="428" font-size="26" font-weight="bold" fill="#111111" text-anchor="end">0/100</text>
+<text x="1096" y="458" font-size="18" fill="#666666" text-anchor="end">HTTP 503</text>
+<line x1="104" y1="480" x2="1096" y2="480" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="552" font-size="22" fill="#222222">Automated tests</text><text x="1096" y="552" font-size="22" font-weight="bold" fill="#EA580C" text-anchor="end">19 / 19 passing</text>
+<rect x="64" y="612" width="330" height="36" rx="18" fill="#111111"/>
+<text x="229" y="637" font-size="18" font-weight="bold" fill="#FFF8F0" text-anchor="middle">Demo — synthetic data</text>
+<text x="1136" y="637" font-size="18" fill="#666666" text-anchor="end">Enjy Alkady — portfolio</text>
+</svg>
