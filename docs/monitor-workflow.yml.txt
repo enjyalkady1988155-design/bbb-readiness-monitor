@@ -1,0 +1,29 @@
+name: BBB Readiness Monitor
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bbb-monitor
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python3 -m unittest test_monitor -v
+      - name: Run readiness check
+        run: python3 monitor.py --config config.json --history history.jsonl --report report.html || test $? -eq 2
+      - name: Save history and report
+        run: |
+          git config user.name "bbb-readiness-monitor"
+          git config user.email "contact@example.com"
+          git add history.jsonl report.html
+          git diff --cached --quiet || git commit -m "chore: readiness check [skip ci]"
+          git push

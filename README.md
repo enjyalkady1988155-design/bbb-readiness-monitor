@@ -8,7 +8,7 @@ Zero-cost uptime/change monitor for up to 5 public URLs, with history and an HTM
 Small businesses cannot justify paid monitoring, yet a silently broken booking/contact page costs them customers.
 
 ## What was built
-A Python monitor (stdlib) that checks public URLs on a schedule (GitHub Actions workflow included), records history, detects changes/downtime and renders an HTML report. No SMS/SLA claims; alerting is report-based.
+A Python monitor (stdlib) that checks public URLs on a schedule (GitHub Actions workflow template in `docs/monitor-workflow.yml.txt`), records history, detects changes/downtime and renders an HTML report. No SMS/SLA claims; alerting is report-based.
 
 ## Tech
 Python (stdlib only), GitHub Actions, HTML report
